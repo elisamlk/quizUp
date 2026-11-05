@@ -4,6 +4,7 @@ import Script from "next/script";
 import "./globals.css";
 import Header from "@/components/Header";
 import { SiteFooter } from "@/components/Footer";
+import MoneytizerFooter from "@/components/ads/MoneytizerFooter";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -299,6 +300,7 @@ export default function RootLayout({
         ) : null}
 
         <SiteFooter />
+             <MoneytizerFooter />
       </body>
     </html>
   );
